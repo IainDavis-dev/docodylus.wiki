@@ -1,1 +1,4 @@
-Scooby Dooby Doo
+```mermaid
+graph LR
+
+```
