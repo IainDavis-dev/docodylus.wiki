@@ -14,6 +14,10 @@ HTML img tag PNG
 
 <img src="./diagrams/code-organization.drawio.png"/>
 
-
 Separate export, SVG:
+
 ![No embedded source](./diagrams/code-organization.svg)
+
+Separate export, PNG:
+
+![No embedded source](./diagrams/code-organization.png)
