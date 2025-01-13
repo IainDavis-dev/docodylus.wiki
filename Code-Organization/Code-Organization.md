@@ -1,1 +1,1 @@
-![test](./diagrams/code-organization.drawio.svg)
+![test](./diagrams/code-organization.svg)
