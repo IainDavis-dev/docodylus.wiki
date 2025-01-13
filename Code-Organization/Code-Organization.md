@@ -1,3 +1,3 @@
-![test SVG](./code-organization.drawio.svg)
+![test SVG](./diagrams/code-organization.drawio.svg)
 
-![test PNG](./code-organization.drawio.png)
+![test PNG](./diagrams/code-organization.drawio.png)
