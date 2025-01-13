@@ -1,0 +1,1 @@
+![Code Organization diagram](./diagrams/code-organization.drawio.svg)
