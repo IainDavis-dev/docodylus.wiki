@@ -1,1 +1,1 @@
-![test](/code-organization.drawio.svg)
+![test](../code-organization.drawio.svg)
